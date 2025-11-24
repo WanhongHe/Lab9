@@ -1,0 +1,7 @@
+Q1: Double.parseDouble() throws an unchecked exception called NumberFormatException.
+It is unchecked because it comes from RuntimeException, so Java does not force us to catch it.
+If the string is not a number, the program will crash, but Java does not require try/catch for this method.
+
+Q2: Scanner(File source) throws a checked exception, which is FileNotFoundException.
+It is checked because it comes from IOException, and Java wants us to handle this kind of error.
+So we must use try/catch or write throws in the method, or the program will not compile.
